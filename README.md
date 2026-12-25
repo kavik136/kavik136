@@ -1,68 +1,79 @@
 <div align="center">
 
-# Hi, I'm Kavi Khare 👋
+# 🌾 GraminRath
 
-### Building practical technology for real-world problems
+### Agentic decision support for smallholder farmers
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+Helping farmers choose better markets, plan shared transport and understand the money they take home.
 
-[![GraminRath](https://img.shields.io/badge/Live_Demo-GraminRath-174F3D?style=for-the-badge)](YOUR_VERCEL_URL)
+<br />
+
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-GraminRath-174F3D?style=for-the-badge)](YOUR_VERCEL_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kavi_Khare-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](YOUR_REPOSITORY_URL)
 
 </div>
 
 ---
 
-## 🌾 Featured Project: GraminRath
+## 👋 Hi, I'm Kavi Khare
 
-**GraminRath** is an agentic agricultural decision-support platform for smallholder farmers.
+I enjoy building practical digital products that turn complex information into clear, useful decisions.
 
-It helps farmers:
+My main project is **GraminRath**, an agricultural planning platform designed around the everyday decisions faced by smallholder farmers.
 
-- 📍 Compare mandi destinations
-- 💰 Estimate take-home income
-- 🚚 Plan shared transport
-- 🌡️ Consider perishability and crop-loss risk
-- 🤖 Ask RathAI questions and test what-if scenarios
-- 🎫 Download a PDF trip ticket
+---
+
+## 🌾 What is GraminRath?
+
+A better mandi price does not always mean better earnings.
+
+A farmer also needs to consider:
+
+- Transport and freight costs
+- Toll charges and market fees
+- Travel time and crop exposure
+- Shared vehicle capacity
+- Estimated crop-loss risk
+- The final amount taken home
+
+GraminRath brings these factors together in one workspace and recommends a destination using estimated net income rather than headline price alone.
 
 > **Choose the mandi by what you take home. Share the journey.**
 
+---
+
 ## 🤖 RathAI
 
-RathAI explains recommendations, answers follow-up questions and previews how a decision changes when the farmer changes the crop, destination, freight or risk conditions.
+RathAI is the agentic decision assistant inside GraminRath.
 
-## 🛠️ Technology
+It can:
 
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+- Explain why one mandi is recommended
+- Break down revenue, freight and deductions
+- Answer follow-up questions about the plan
+- Compare alternative destinations
+- Preview what changes when the farmer changes a condition
+- Explain how shared freight is divided
+- Help review the proposed journey before dispatch
 
-[🔗 View GraminRath live](YOUR_VERCEL_URL)
-
----
-
-## 🧠 What I Care About
-
-- Human-centered product design
-- Agentic AI and explainable decision support
-- Agricultural technology
-- Clean, responsive web experiences
-- Turning complex information into practical decisions
-
-## 📌 Currently Working On
-
-- Refining RathAI’s reasoning
-- Improving farmer-focused workflows
-- Building tools for local market and transport decisions
+RathAI is designed to make the recommendation understandable, so farmers can inspect the reasoning instead of receiving a single unexplained answer.
 
 ---
 
-<div align="center">
+## 🔄 How the platform works
 
-### Thanks for visiting my profile 🌱
-
-*Building technology that helps people make better decisions.*
-
-</div>
+```text
+Harvest details
+      ↓
+Market comparison
+      ↓
+Crop-loss and journey estimate
+      ↓
+Shared freight matching
+      ↓
+Net-income recommendation
+      ↓
+RathAI explanation
+      ↓
+Trip-ticket PDF
