@@ -130,9 +130,6 @@
 
 ---
 
-### ♟️ Beyond Code
-- Participated in **ABES Chess Championship 2026 (ACC '26)** & **International Yoga Day 2026**.
-
 <div align="center">
   <sub>Made with ❤️ by Kavi Khare</sub>
 </div>
