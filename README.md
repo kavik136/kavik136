@@ -10,19 +10,16 @@
 
 <!-- Social & Coding Badges -->
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+  <a href="https://linkedin.com/in/kavikhare" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/kavi_khare_0621/" target="_blank">
+  <a href="https://leetcode.com/u/kavi_khare/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
-  </a>
-  <a href="mailto:kavi.25b01011027@abes.ac.in">
+  <a href="mailto:kavikhare2006@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=kavik136&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
@@ -31,10 +28,10 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Second-year **B.Tech CSE** student at **ABES Engineering College, Ghaziabad** (*2025–2029*) with a **9.37 / 10.0 CGPA**.
+- 🎓 Second-year **B.Tech CSE** student at **ABES Engineering College, Ghaziabad** (*2025–2029*).
 - 🌍 Creator of **[MaterialMatch](#-featured-project-materialmatch)** — a full-stack circular-economy MERN platform aligned with **UN SDG 12**.
 - 🤖 Completed the **6-week IBM SkillsBuild, AICTE & BharatCares Machine Learning & Applied AI Internship**.
-- 📊 **NASSCOM FutureSkills Prime Gold Certified** in **Exploratory Data Analysis (98/100)**.
+- 📊 **NASSCOM FutureSkills Prime Gold Certified** in **Exploratory Data Analysis**.
 - 💻 Actively solving **Data Structures & Algorithms** — **113+ problems solved** across LeetCode (**63**) and CodeChef (**50**).
 - 🚀 Built prototypes at **HackSynergy** (*24-hr National Hackathon*, Team TechTonic) and **Exora 2.0** (Team HyperionOne).
 
@@ -47,7 +44,7 @@
 **MaterialMatch** is a full-stack circular-economy platform that connects organizations with reusable surplus materials (wood, fabric, cardboard, packaging, construction supplies, organic waste) so they can be discovered, requested, and exchanged instead of sent to landfills.
 
 <p align="left">
-  <a href="YOUR_LIVE_WEBSITE_URL" target="_blank">
+  <a href="https://materialmatch-dlsptdetr-porjects2.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Live%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Website" />
   </a>
   <a href="YOUR_MATERIALMATCH_REPO_URL" target="_blank">
@@ -122,16 +119,16 @@
 > Replace `YOUR_GITHUB_USERNAME` below with your actual GitHub username.
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kavik136&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=kavik136&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0F172A&color=F8FAFC&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kavik136&bg_color=0F172A&color=F8FAFC&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
 </div>
 
 ---
