@@ -47,7 +47,7 @@
   <a href="https://materialmatch-dlsptdetr-porjects2.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Live%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Website" />
   </a>
-  <a href="YOUR_MATERIALMATCH_REPO_URL" target="_blank">
+  <a href="https://github.com/kavik136/MaterialMatch.git" target="_blank">
     <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
   </a>
   <img src="https://img.shields.io/badge/UN%20SDG%2012-BF8B2E?style=for-the-badge&logo=unitednations&logoColor=white" alt="UN SDG 12" />
@@ -120,7 +120,7 @@
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kavik136&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavik136&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8" alt="Top Languages" />
 </div>
 
 <div align="center">
