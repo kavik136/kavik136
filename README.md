@@ -1,10 +1,10 @@
-<!-- Top Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=200&section=header&text=Kavi%20Khare&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=CSE%20Undergrad%20%E2%80%A2%20Full-Stack%20%26%20AI%2FML%20Builder%20%E2%80%A2%20Problem%20Solver&descAlignY=62&descSize=18&animation=fadeIn" />
-
 <div align="center">
 
-<!-- Animated Typing Subtitle -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+impactful+full-stack+%26+AI%2FML+solutions+%F0%9F%9A%80;B.Tech+CSE+%40+ABES+Engineering+College+(9.37+CGPA);113%2B+DSA+Problems+Solved+%E2%80%A2+Hackathon+Builder" alt="Typing SVG" />
+<!-- Large Animated Title -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=1200&pause=99999&color=F8FAFC&center=true&vCenter=true&width=720&height=70&lines=Hey%2C+I'm+Kavi+Khare+%F0%9F%91%8B" alt="Kavi Khare" />
+
+<!-- Smooth Multi-Line Animated Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=750&height=45&repeat=true&lines=Full-Stack+MERN+Developer+%E2%80%A2+AI+%26+ML+Explorer+%F0%9F%9A%80;B.Tech+CSE+%40+ABES+Engineering+College+(2025%E2%80%932029);Creator+of+MaterialMatch+%E2%80%A2+UN+SDG+12+Builder+%F0%9F%8C%B1;113%2B+DSA+Problems+Solved+%E2%80%A2+Hackathon+Enthusiast+%F0%9F%92%BB" alt="Animated Subtitle" />
 
 <br/>
 
@@ -102,12 +102,12 @@
 
 ---
 
-### 🏆 Highlights & Credentials
+### 🏆 Highlights & Achievements
 
-| Credential / Achievement | Organization | Highlight |
+| Achievement | Organization | Highlight |
 | :--- | :--- | :--- |
-| **ML & Applied AI Internship (6 Weeks)** | IBM SkillsBuild, AICTE & BharatCares | Credential ID: `BHIBMML01204` |
-| **Exploratory Data Analysis (Gold)** | NASSCOM FutureSkills Prime / MeitY | **98 / 100** (`FSP/2026/11/10529441`) |
+| **ML & Applied AI Internship (6 Weeks)** | IBM SkillsBuild, AICTE & BharatCares | Completed |
+| **Exploratory Data Analysis (Gold)** | NASSCOM FutureSkills Prime / MeitY | **98 / 100** |
 | **HackSynergy (24-Hr National Hackathon)** | E-Cell IPEC & MeitY Startup Hub | Team **TechTonic** |
 | **Exora 2.0: Unveil The Build** | GDG / ABES Engineering College | Team **HyperionOne** |
 | **SHL English Comprehension** | SHL | **CEFR C1** (74/100) |
@@ -116,19 +116,16 @@
 
 ### 📊 GitHub Analytics
 
-> Replace `YOUR_GITHUB_USERNAME` below with your actual GitHub username.
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kavik136&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavik136&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8" alt="Top Languages" />
-</div>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kavik136&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kavik136&bg_color=0F172A&color=F8FAFC&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
+  <img src="https://img.shields.io/github/followers/kavik136?style=for-the-badge&color=0284C7&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/kavik136?affiliations=OWNER&style=for-the-badge&color=38BDF8&logo=github" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=kavik136&label=Profile%20Views&color=0F172A&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
@@ -136,6 +133,6 @@
 ### ♟️ Beyond Code
 - Participated in **ABES Chess Championship 2026 (ACC '26)** & **International Yoga Day 2026**.
 
-<!-- Bottom Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E293B,100:0F172A&height=120&section=footer" />
-
+<div align="center">
+  <sub>Made with ❤️ by Kavi Khare</sub>
+</div>
