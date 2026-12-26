@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=1200&pause=99999&color=F8FAFC&center=true&vCenter=true&width=720&height=70&lines=Hey%2C+I'm+Kavi+Khare+%F0%9F%91%8B" alt="Kavi Khare" />
 
 <!-- Smooth Multi-Line Animated Subtitle -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=750&height=45&repeat=true&lines=Web+Dev+%E2%80%A2+AI+%26+ML+Explorer+%F0%9F%9A%80;CSE+Undergrad+%40+ABES+Engineering+College+(2025%E2%80%932029);Creator+of+MaterialMatch+%E2%80%A2+UN+SDG+12+Builder+%F0%9F%8C%B1;113%2B+DSA+Problems+Solved+%E2%80%A2+Hackathon+Enthusiast+%F0%9F%92%BB" alt="Animated Subtitle" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=750&height=45&repeat=true&lines=Web+Dev+%E2%80%A2+AI+%26+ML+Explorer+%F0%9F%9A%80;CS+Undergrad+%40+ABES+Engineering+College+(2025%E2%80%932029);Creator+of+MaterialMatch+%E2%80%A2+UN+SDG+12+Builder+%F0%9F%8C%B1;113%2B+DSA+Problems+Solved+%E2%80%A2+Hackathon+Enthusiast+%F0%9F%92%BB" alt="Animated Subtitle" />
 
 <br/>
 
